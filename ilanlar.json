@@ -1,0 +1,34 @@
+{
+  "aktifIlanlar": [
+    {
+      "id": "101",
+      "kurumAdi": "Milli Eğitim Bakanlığı (MEB)",
+      "kadroUnvani": "Sözleşmeli İlköğretim Matematik Öğretmeni",
+      "egitimDuzeyi": "Lisans",
+      "kabulEdilenBolumler": ["İlköğretim Matematik Öğretmenliği", "Matematik"],
+      "nitelikKodlari": ["4549", "4547"],
+      "tabanPuan": 74.5,
+      "kontenjan": 1200,
+      "baslangicTarihi": "14 Aralık 2026",
+      "sonBasvuruTarihi": "28 Aralık 2026",
+      "yayinTarihi": "Bugün",
+      "resmiKaynak": "Resmi Gazete / MEB",
+      "ozelSartlar": "Eğitim Fakültesi mezunu olmak veya Pedagojik Formasyon belgesine sahip olmak.",
+      "istenilenBelgeler": ["KPSS Sonuç Belgesi", "Mezuniyet Belgesi (e-Devlet)", "Adli Sicil Kaydı"],
+      "gerekenSertifikalar": ["Pedagojik Formasyon (Fen-Edebiyat için)"],
+      "ilanSitesiLinki": "https://personel.meb.gov.tr",
+      "basvuruSitesiLinki": "https://ilkatama.meb.gov.tr"
+    }
+  ],
+  "beklenenAlimlar": [
+    {
+      "id": "b101",
+      "kurumAdi": "ÖSYM Merkezi Atama (KPSS 2026/2)",
+      "tahminiKadro": "4001 / 3001 / 2001 Düz Memurluk",
+      "beklenenDonem": "Aralık 2026 Sonu",
+      "egitimDuzeyi": "Lisans / Önlisans / Ortaöğretim",
+      "aciklama": "Mülakatsız doğrudan puan üstünlüğü ile merkezi yerleştirme.",
+      "kaynakNotu": "ÖSYM Takvimi"
+    }
+  ]
+}
